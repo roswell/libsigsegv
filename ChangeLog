@@ -1,5 +1,10 @@
 2026-12-24  Bruno Haible  <bruno@clisp.org>
 
+	Fix catching stack overflow on Windows 11 + mingw + MSVCRT.
+	* src/sigsegv.h.in (SIGSTKSZ): Define to 32 KiB on 64-bit Windows.
+
+2026-12-24  Bruno Haible  <bruno@clisp.org>
+
 	Fix a warning on Windows/arm64.
 	* src/windows-arm64.asm: Terminate the file with 'END'.
 
